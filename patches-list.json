@@ -1,0 +1,268 @@
+{
+  "version": "2.5.0-dev.1",
+  "patches": [
+    {
+      "name": "Bypass signature check",
+      "description": null,
+      "use": true,
+      "dependencies": [],
+      "compatiblePackages": {
+        "com.instagram.android": [
+          "424.0.0.49.64"
+        ]
+      },
+      "options": []
+    },
+    {
+      "name": "Disable Reels scrolling",
+      "description": "Disables the endless scrolling behavior in Instagram Reels, preventing swiping to the next Reel. Note: On a clean install, the 'Tip' animation may appear but will stop on its own after a few seconds.",
+      "use": true,
+      "dependencies": [],
+      "compatiblePackages": {
+        "com.instagram.android": [
+          "424.0.0.49.64"
+        ]
+      },
+      "options": []
+    },
+    {
+      "name": "Disable story auto flipping",
+      "description": "Disable stories automatically flipping/skipping after some seconds.",
+      "use": true,
+      "dependencies": [],
+      "compatiblePackages": {
+        "com.instagram.android": [
+          "424.0.0.49.64"
+        ]
+      },
+      "options": []
+    },
+    {
+      "name": "Hide Stories from Home",
+      "description": "Hides Stories from the main page, by removing the buttons.",
+      "use": false,
+      "dependencies": [],
+      "compatiblePackages": {
+        "com.instagram.android": [
+          "424.0.0.49.64"
+        ]
+      },
+      "options": []
+    },
+    {
+      "name": "Hide ads",
+      "description": null,
+      "use": true,
+      "dependencies": [],
+      "compatiblePackages": {
+        "com.instagram.android": [
+          "424.0.0.49.64"
+        ]
+      },
+      "options": []
+    },
+    {
+      "name": "Hide explore feed",
+      "description": "Hides posts and reels from the explore/search page.",
+      "use": true,
+      "dependencies": [],
+      "compatiblePackages": {
+        "com.instagram.android": [
+          "424.0.0.49.64"
+        ]
+      },
+      "options": []
+    },
+    {
+      "name": "Hide feed content",
+      "description": "Hide the feed content, leaving only stories in the home page.",
+      "use": false,
+      "dependencies": [],
+      "compatiblePackages": {
+        "com.instagram.android": [
+          "424.0.0.49.64"
+        ]
+      },
+      "options": []
+    },
+    {
+      "name": "Hide navigation buttons",
+      "description": "Hides navigation bar buttons, such as the Reels and Create button. Choose what button to hide using the patch options.",
+      "use": true,
+      "dependencies": [
+        "BytecodePatch"
+      ],
+      "compatiblePackages": {
+        "com.instagram.android": [
+          "424.0.0.49.64"
+        ]
+      },
+      "options": [
+        {
+          "key": "hideHome",
+          "title": "Hide Home",
+          "description": "Permanently hides the Home button. App starts at next available tab.",
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "hideReels",
+          "title": "Hide Reels",
+          "description": "Permanently hides the Reels button.",
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": true,
+          "values": null
+        },
+        {
+          "key": "hideDirect",
+          "title": "Hide Direct",
+          "description": "Permanently hides the Direct button.",
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "hideSearch",
+          "title": "Hide Search",
+          "description": "Permanently hides the Search button.",
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "hideProfile",
+          "title": "Hide Profile",
+          "description": "Permanently hides the Profile button.",
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "hideCreate",
+          "title": "Hide Create",
+          "description": "Permanently hides the Create button.",
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": true,
+          "values": null
+        }
+      ]
+    },
+    {
+      "name": "Hide notes tray",
+      "description": "Hides the notes tray from the direct tab.",
+      "use": true,
+      "dependencies": [],
+      "compatiblePackages": {
+        "com.instagram.android": [
+          "424.0.0.49.64"
+        ]
+      },
+      "options": []
+    },
+    {
+      "name": "Hide reshare button",
+      "description": "Hides the reshare button from both posts and reels.",
+      "use": true,
+      "dependencies": [],
+      "compatiblePackages": {
+        "com.instagram.android": [
+          "424.0.0.49.64"
+        ]
+      },
+      "options": []
+    },
+    {
+      "name": "Hide suggested content",
+      "description": "Hides suggested stories, reels, threads and survey from feed (Suggested posts will still be shown).",
+      "use": true,
+      "dependencies": [],
+      "compatiblePackages": {
+        "com.instagram.android": [
+          "424.0.0.49.64"
+        ]
+      },
+      "options": []
+    },
+    {
+      "name": "Limit feed to following profiles",
+      "description": "Filters the home feed to display only content from profiles you follow.",
+      "use": true,
+      "dependencies": [
+        "BytecodePatch"
+      ],
+      "compatiblePackages": {
+        "com.instagram.android": [
+          "424.0.0.49.64"
+        ]
+      },
+      "options": []
+    },
+    {
+      "name": "Remove build expired popup",
+      "description": "Removes the popup that appears after a while, when the app version ages.",
+      "use": true,
+      "dependencies": [],
+      "compatiblePackages": {
+        "com.instagram.android": [
+          "424.0.0.49.64"
+        ]
+      },
+      "options": []
+    },
+    {
+      "name": "Unlock Premium features",
+      "description": "Unlock Premium features. You have to be logged in with an account.",
+      "use": true,
+      "dependencies": [],
+      "compatiblePackages": {
+        "fr.chargeprice.app": [
+          "3.9.2"
+        ]
+      },
+      "options": []
+    },
+    {
+      "name": "Unlock Premium features",
+      "description": "Unlock Premium features. Some features are not possible to patch (server sided), such as saving a multi-days hike.",
+      "use": true,
+      "dependencies": [],
+      "compatiblePackages": {
+        "de.komoot.android": [
+          "2025.38.2"
+        ]
+      },
+      "options": []
+    },
+    {
+      "name": "Unlock Pro features",
+      "description": "Unlock Pro features (park4night +). You have to be logged in with an account.",
+      "use": true,
+      "dependencies": [],
+      "compatiblePackages": {
+        "fr.tramb.park4night": [
+          "7.1.11"
+        ]
+      },
+      "options": []
+    },
+    {
+      "name": "Unlock premium features",
+      "description": null,
+      "use": true,
+      "dependencies": [],
+      "compatiblePackages": {
+        "cz.seznam.mapy": [
+          "26.3.1"
+        ]
+      },
+      "options": []
+    }
+  ]
+}
